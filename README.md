@@ -45,6 +45,7 @@ Tools where storyboarding is one step in a broader AI video pipeline.
 - **[LTX Studio](https://ltx.studio/)** — Full AI video production platform, $150M funded. Storyboarding is intermediate step before animatic. *Best for AI-forward studios building full short films end-to-end. Steep learning curve.*
 - **[Runway](https://runwayml.com/)** — AI video generation with image-to-video and director-style controls. Not storyboard-first but produces storyboard-like keyframes.
 - **[Pika](https://pika.art/)** — Idea-to-video AI platform. Faster than Runway, smaller per-clip generation.
+- **[Ciaro Pro](https://ciaro.pro/)** — Production workspace for creative teams making episodic content in-house. Imports scripts, builds storyboards, and gives teams shared character, location and prop assets, review, and editorial handoff tools. *Best for teams carrying assets and approvals across episodes.*
 
 ## Script format converters
 
