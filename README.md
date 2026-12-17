@@ -53,6 +53,7 @@ Tools that help you work with screenplay formats programmatically.
 - **[Fountain](https://fountain.io/)** — Plain text screenplay format. Open standard. The simplest way to write scripts that machines can read.
 - **[FDX Reader](https://github.com/snorrwe/fdx-reader)** — Python library to parse Final Draft .fdx files.
 - **[Celtx](https://www.celtx.com/)** — Pre-production planning SaaS. Strong script-to-shotlist integration.
+- **[Manye Storyboard Kit](https://github.com/yaogengzhu/manye-storyboard-kit)** — Open-source (MIT) 8-field AI comic storyboard JSON Schema, zero-dependency continuity linter CLI, and prompt/Markdown/CSV compiler with a [live browser workbench](https://yaogengzhu.github.io/manye-storyboard-kit/).
 
 ## Character consistency research
 
