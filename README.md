@@ -62,6 +62,7 @@ The core technical problem in AI storyboarding is keeping the same character acr
 - **[IP-Adapter](https://github.com/tencent-ailab/IP-Adapter)** — Tencent's image prompt adapter for diffusion models. Foundation tech for character conditioning.
 - **[InstantID](https://github.com/InstantID/InstantID)** — Identity-preserving image generation. Strong face consistency for portraits.
 - **[PhotoMaker](https://github.com/TencentARC/PhotoMaker)** — Identity-aware multi-image generation from Tencent ARC.
+- **[ReMynd](https://remyndai.com)** — macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Learn
 
